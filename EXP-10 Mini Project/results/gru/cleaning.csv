@@ -1,0 +1,6 @@
+stage,pairs
+original training pairs,50000
+after removing empty pairs,50000
+after removing duplicate pairs,49008
+after removing overlap with validation/test,48840
+after length and ratio filtering,48118

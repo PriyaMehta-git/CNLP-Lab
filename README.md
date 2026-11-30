@@ -17,6 +17,8 @@ This repository contains the laboratory experiments conducted for the Computatio
 | **2** | **Basic Text Preprocessing** | Implementation of core natural language preprocessing pipelines including text cleaning, tokenization, and stop word removal utilizing NLTK and spaCy. |
 | **3** | **Stemming, Lemmatization and Regular Expression** | Implementation of rule-based stemming (Porter), vocabulary-based lemmatization (WordNet), and pattern extraction using Regular Expressions. |
 | **4** | **Term Frequency and NER** | Implementation of Term-Frequency, TF-IDF, and Named Entity Recognition using both NLP toolkits and native Python from-scratch approaches. | 
+| **9** | **Mini Project: Hinglish Cyberbullying Detection** | 7-class text classification comparing Naive Bayes, Logistic Regression, Linear SVM, Random Forest and BiLSTM. See [EXP-9 Mini Project](EXP-9%20Mini%20Project/). |
+| **10** | **Mini Project: English to Assamese Translation** | Low-resource neural machine translation comparing a GRU with attention and a Transformer. See [EXP-10 Mini Project](EXP-10%20Mini%20Project/). |
 
 ## Structure
 Each experiment directory contains:

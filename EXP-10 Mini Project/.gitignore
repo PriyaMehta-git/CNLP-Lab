@@ -1,0 +1,5 @@
+data/*.txt
+__pycache__/
+*.pt
+results_smoke/
+translation.txt

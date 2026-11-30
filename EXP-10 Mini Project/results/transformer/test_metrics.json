@@ -1,0 +1,10 @@
+{
+  "model": "transformer",
+  "BLEU": 3.678320258077666,
+  "chrF": 25.694911762702333,
+  "TER": 87.2721318633337,
+  "best_valid_chrF": 24.922275490769685,
+  "parameters": 9626624,
+  "epochs_run": 30,
+  "train_minutes": 28.6
+}

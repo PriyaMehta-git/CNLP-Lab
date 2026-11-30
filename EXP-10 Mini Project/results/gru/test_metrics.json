@@ -1,0 +1,10 @@
+{
+  "model": "gru",
+  "BLEU": 2.2846925197380235,
+  "chrF": 17.024768635543158,
+  "TER": 92.3188880398792,
+  "best_valid_chrF": 17.751058050866174,
+  "parameters": 9256128,
+  "epochs_run": 30,
+  "train_minutes": 19.5
+}

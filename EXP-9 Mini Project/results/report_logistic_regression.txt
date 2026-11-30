@@ -1,0 +1,13 @@
+                   precision    recall  f1-score   support
+
+          abusive     0.7143    0.5743    0.6367       148
+              age     0.8603    0.9070    0.8830       129
+           gender     0.7233    0.8156    0.7667       141
+          mockery     0.4842    0.3622    0.4144       127
+not_cyberbullying     0.7208    0.8650    0.7864       200
+        offensive     0.6172    0.6371    0.6270       124
+         religion     0.8699    0.8168    0.8425       131
+
+         accuracy                         0.7220      1000
+        macro avg     0.7129    0.7111    0.7081      1000
+     weighted avg     0.7148    0.7220    0.7143      1000
