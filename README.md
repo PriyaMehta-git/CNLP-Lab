@@ -17,6 +17,7 @@ This repository contains the laboratory experiments conducted for the Computatio
 | **2** | **Basic Text Preprocessing** | Implementation of core natural language preprocessing pipelines including text cleaning, tokenization, and stop word removal utilizing NLTK and spaCy. |
 | **3** | **Stemming, Lemmatization and Regular Expression** | Implementation of rule-based stemming (Porter), vocabulary-based lemmatization (WordNet), and pattern extraction using Regular Expressions. |
 | **4** | **Term Frequency and NER** | Implementation of Term-Frequency, TF-IDF, and Named Entity Recognition using both NLP toolkits and native Python from-scratch approaches. | 
+| **5** | **Subword Tokenization, POS Tagging and Word2Vec** | BPE and SentencePiece tokenizers (pretrained and trained on the corpus), POS tagging with spaCy and NLTK, and Word2Vec CBOW and Skip-Gram with cosine similarity. See [EXP-5](EXP-5/). |
 | **6** | **GloVe and N-gram Language Model** | GloVe from scratch and pretrained (Gensim), plus next-word prediction with N-grams. See [EXP-6](EXP-6/). |
 | **7** | **Text Classification with Deep Learning** | IMDB sentiment: Logistic Regression, LSTM, vanilla Transformer and BERT (BERT run pending). See [EXP-7](EXP-7/). |
 | **8** | **Abstractive Summarization** | mT5 vs mBART on XL-Sum Hindi (GPU run pending). See [EXP-8](EXP-8/). |
