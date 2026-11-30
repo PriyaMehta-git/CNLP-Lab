@@ -19,7 +19,7 @@ This repository contains the laboratory experiments conducted for the Computatio
 | **4** | **Term Frequency and NER** | Implementation of Term-Frequency, TF-IDF, and Named Entity Recognition using both NLP toolkits and native Python from-scratch approaches. | 
 | **5** | **Subword Tokenization, POS Tagging and Word2Vec** | BPE and SentencePiece tokenizers (pretrained and trained on the corpus), POS tagging with spaCy and NLTK, and Word2Vec CBOW and Skip-Gram with cosine similarity. See [EXP-5](EXP-5/). |
 | **6** | **GloVe and N-gram Language Model** | GloVe from scratch and pretrained (Gensim), plus next-word prediction with N-grams. See [EXP-6](EXP-6/). |
-| **7** | **Text Classification with Deep Learning** | IMDB sentiment: Logistic Regression, LSTM, vanilla Transformer and BERT (BERT run pending). See [EXP-7](EXP-7/). |
+| **7** | **Text Classification with Deep Learning** | IMDB sentiment: Logistic Regression, LSTM, vanilla Transformer and BERT. See [EXP-7](EXP-7/). |
 | **8** | **Abstractive Summarization** | mT5 vs mBART on XL-Sum Hindi (GPU run pending). See [EXP-8](EXP-8/). |
 | **9** | **Mini Project: Hinglish Cyberbullying Detection** | 7-class text classification comparing Naive Bayes, Logistic Regression, Linear SVM, Random Forest and BiLSTM. See [EXP-9 Mini Project](EXP-9%20Mini%20Project/). |
 | **10** | **Mini Project: English to Assamese Translation** | Low-resource neural machine translation comparing a GRU with attention and a Transformer. See [EXP-10 Mini Project](EXP-10%20Mini%20Project/). |

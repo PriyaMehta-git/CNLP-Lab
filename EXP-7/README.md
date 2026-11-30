@@ -3,7 +3,7 @@
 | Notebook | Models | Status |
 |---|---|---|
 | `7a_LogReg_LSTM_Transformer.ipynb` | Logistic Regression, LSTM, vanilla Transformer encoder | Run, outputs saved |
-| `7b_BERT.ipynb` | Pretrained `bert-base-uncased`, plus the four-model comparison | **Not run yet** (needs a Colab GPU) |
+| `7b_BERT.ipynb` | Pretrained `bert-base-uncased`, plus the four-model comparison | Run on a Colab GPU, outputs saved |
 
 ## Dataset
 IMDB 50K movie reviews (balanced positive/negative), from the [reference repository](https://github.com/Ankit152/IMDB-sentiment-analysis) in the experiment sheet. The notebooks download it automatically.
@@ -33,21 +33,25 @@ Neural models keep the epoch with the best validation F1 (up to 8 epochs, patien
 ## Results (test set, macro-averaged)
 | Model | Accuracy | Precision | Recall | F1 | False positives | False negatives |
 |---|---|---|---|---|---|---|
-| **Logistic Regression** | **0.9155** | **0.9159** | **0.9154** | **0.9155** | 247 | 172 |
+| **BERT** | **0.9425** | **0.9425** | **0.9425** | **0.9425** | 143 | 142 |
+| Logistic Regression | 0.9155 | 0.9159 | 0.9154 | 0.9155 | 247 | 172 |
 | LSTM | 0.8919 | 0.8926 | 0.8920 | 0.8919 | 215 | 321 |
 | Vanilla Transformer | 0.8657 | 0.8657 | 0.8656 | 0.8657 | 347 | 319 |
 
-BERT results will be added after running 7b.
+BERT validation F1: 0.9344 after epoch 1 and 0.9439 after epoch 2.
 
-![Comparison](results/comparison.png)
+![Comparison](results/comparison_all.png)
 ![Training curves](results/training_curves.png)
 
-| Logistic Regression | LSTM | Vanilla Transformer |
-|---|---|---|
-| ![](results/cm_logistic_regression.png) | ![](results/cm_lstm.png) | ![](results/cm_vanilla_transformer.png) |
+The training curves cover the LSTM and the vanilla Transformer.
+
+| Logistic Regression | LSTM | Vanilla Transformer | BERT |
+|---|---|---|---|
+| ![](results/cm_logistic_regression.png) | ![](results/cm_lstm.png) | ![](results/cm_vanilla_transformer.png) | ![](results/cm_bert.png) |
 
 ## Analysis
-- Logistic Regression scored highest of the three. A likely reason is that words and word pairs are strong sentiment clues, and it uses the full review, while the neural models see at most 200 tokens.
+- BERT scored highest, 2.7 percentage points above Logistic Regression in F1. A likely reason is its pretrained language knowledge. It also reads up to 256 tokens and uses a different tokenizer than the other neural models, so this experiment does not separate these factors.
+- Logistic Regression came second. A likely reason is that words and word pairs are strong sentiment clues, and it uses the full review, while the LSTM and vanilla Transformer see at most 200 tokens.
 - The LSTM misses more positive reviews (321) than it wrongly marks as positive (215).
 - The from-scratch Transformer scored lowest. It has no pretrained knowledge; limited data and settings are possible reasons. Both neural models overfit: training loss kept falling after validation F1 peaked.
 - Hyperparameters were not searched extensively, and each model was run once.
